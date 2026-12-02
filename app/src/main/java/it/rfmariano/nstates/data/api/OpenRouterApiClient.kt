@@ -43,7 +43,7 @@ class OpenRouterApiClient @Inject constructor(
                 ?.let { safeApiKey ->
                     header(HttpHeaders.Authorization, "Bearer $safeApiKey")
                 }
-            header("HTTP-Referer", "https://github.com/Biri0/nstates")
+            header("HTTP-Referer", "https://github.com/rfmariano/nstates")
             header("X-Title", "NStates")
         }
         if (!response.status.isSuccess()) {
@@ -84,7 +84,7 @@ class OpenRouterApiClient @Inject constructor(
             contentType(ContentType.Application.Json)
             header(HttpHeaders.Authorization, "Bearer $apiKey")
             header("Accept", "text/event-stream")
-            header("HTTP-Referer", "https://github.com/Biri0/nstates")
+            header("HTTP-Referer", "https://github.com/rfmariano/nstates")
             header("X-Title", "NStates")
             setBody(requestBody)
         }

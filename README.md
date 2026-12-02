@@ -24,7 +24,7 @@ Google Play requires **12 testers for 14 days**, so if you want to install the t
 
 - [Join the Google Group](https://groups.google.com/g/nstates)
 - [Download from Google Play](https://play.google.com/store/apps/details?id=it.rfmariano.nstates)
-- [Download from GitHub Releases](https://github.com/Biri0/NStates/releases)
+- [Download from GitHub Releases](https://github.com/rfmariano/NStates/releases)
 
 ## Requirements
 
